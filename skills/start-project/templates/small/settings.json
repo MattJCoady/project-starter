@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "ask": [
+      "{{a command that publishes, sends or deletes, e.g. Bash(git push *)}}"
+    ],
+    "deny": [
+      "{{Read(a private file that exists here)}}",
+      "{{Edit(a private file that exists here)}}"
+    ]
+  }
+}

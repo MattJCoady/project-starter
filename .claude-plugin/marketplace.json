@@ -1,0 +1,7 @@
+{
+  "name": "project-starter",
+  "owner": { "name": "project-starter" },
+  "plugins": [
+    { "name": "project-starter", "source": "./", "description": "Sets up a way of working with Claude Code in a new project." }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "project-starter",
+  "description": "Sets up a way of working with Claude Code in a new project: short notes that stay true, clear limits, checked results, and clean handovers between sessions.",
+  "version": "0.1.0",
+  "license": "MIT"
+}
