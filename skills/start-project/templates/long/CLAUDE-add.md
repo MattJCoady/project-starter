@@ -1,7 +1,7 @@
 <!-- Lines to add to CLAUDE.md, each under the heading named here. -->
 
 ## Instead of the line "Read first"
-**Read first:** `docs/status.md`, the only place for how things stand now and what comes next, and the newest entries of `docs/log.md`, the diary. If they disagree, find out which is true and mend `status.md`.
+**Read first:** `docs/status.md`, the only place for how things stand now and what comes next, and the newest entries of `docs/log.md`, the diary. If they disagree, find out which is true and mend `status.md`. If neither can be checked, the newest written date wins, never the file's modified time.
 
 ## Add under "How to work"
 - **What is it worth?** Before a larger piece of work, say what it can bring at best and what it costs. If nobody knows, find that out first, cheaply.

@@ -1,6 +1,6 @@
 # Status
 
-As of {{date}}. Whoever changes something changes it here at once.
+As of {{date}}. Whoever changes something changes it here at once. A fact that can drift and that the project itself cannot prove carries its own date, `(checked DATE)`, which changes only when it is checked again.
 
 **How things stand:** {{two or three sentences}}
 
